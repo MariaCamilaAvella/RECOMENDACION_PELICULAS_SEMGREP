@@ -3,12 +3,6 @@ const express = require("express");
 const cors = require("cors");
 const db = require("./database");
 
-// EJEMPLO DE MALA PRÁCTICA: credenciales escritas directamente en el código
-const DB_HOST = "localhost";
-const DB_PORT = "5432";
-const DB_USER = "postgres";
-const DB_PASSWORD = "1234";
-const DB_NAME = "recomienda_peliculas";
 
 const app = express();
 
